@@ -1,19 +1,20 @@
-﻿# Probes Community
+﻿# Probes 社区仓库
 
-Community hub for Probes users and contributors.
+这是 Probes 的公开社区仓库，用于沉淀文档、示例、问题模板与协作流程。
 
-## What this repo is
-- Public docs, examples, issue templates, and contribution workflows.
-- Community support via GitHub Discussions.
+## 本仓库包含
+- 面向用户与贡献者的公开文档
+- 最小复现示例模板
+- Issue / Discussion / PR 协作模板
 
-## What this repo is not
-- It does not contain Probes core proprietary engine source code.
-- It does not include private production infrastructure or secrets.
+## 本仓库不包含
+- Probes 核心商业引擎源码
+- 私有生产基础设施与敏感配置
 
-## Quick links
-- Discussions: https://github.com/Probes-team/probes-community/discussions
-- Issues: https://github.com/Probes-team/probes-community/issues
-- Security: see `SECURITY.md`
+## 快速入口
+- 社区讨论：`https://github.com/Probes-team/probes-community/discussions`
+- 问题反馈：`https://github.com/Probes-team/probes-community/issues`
+- 安全上报：见 `SECURITY.md`
 
-## Contributing
-Please read `CONTRIBUTING.md` before opening issues or PRs.
+## 贡献说明
+提交前请先阅读 `CONTRIBUTING.md`。

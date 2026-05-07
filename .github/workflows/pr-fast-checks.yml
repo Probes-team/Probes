@@ -1,4 +1,4 @@
-﻿name: PR Fast Checks
+﻿name: PR 快速检查
 on:
   pull_request:
 jobs:
@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: echo "Add markdown/link checks here"
+      - run: echo "在这里接入 markdown/link 检查"

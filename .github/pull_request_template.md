@@ -1,12 +1,12 @@
-﻿## Summary
-Describe what changed and why.
+﻿## 变更说明
+请描述本次改动内容与目的。
 
-## Linked Issue
+## 关联 Issue
 Closes #
 
-## Validation
-- [ ] Local checks passed
-- [ ] Docs updated (if needed)
+## 验证
+- [ ] 本地已验证
+- [ ] 文档已同步更新（如适用）
 
-## Risk
-Any rollout or compatibility risks?
+## 风险评估
+是否存在兼容性或流程风险？

@@ -1,16 +1,16 @@
-﻿name: Feature request
-description: Suggest an improvement
+﻿name: 功能建议
+description: 提交功能增强建议
 labels: ["enhancement"]
 body:
   - type: textarea
     id: problem
     attributes:
-      label: Problem statement
+      label: 你遇到的问题
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Proposed solution
+      label: 你的建议方案
     validations:
       required: true

@@ -1,1 +1,1 @@
-﻿This directory contains CI workflows for community repository checks.
+﻿该目录存放社区仓 CI 工作流（PR 快速检查、文档检查等）。

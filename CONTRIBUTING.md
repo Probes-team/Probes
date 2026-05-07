@@ -1,17 +1,23 @@
-﻿# Contributing
+﻿# 贡献指南
 
-We welcome documentation improvements, reproducible bug reports, and examples.
+感谢你对 Probes 的关注与支持。
 
-## Scope
-- Accepted: docs, examples, templates, and community process improvements.
-- Restricted: proprietary core engine code is not hosted in this repository.
+## 贡献范围
+欢迎：
+- 文档改进
+- 可复现问题反馈
+- 最小示例补充
+- 社区流程优化建议
 
-## Before opening an issue
-1. Search existing issues/discussions.
-2. Provide environment details and minimal reproduction.
-3. Attach logs/screenshots with sensitive data removed.
+暂不在本仓接收：
+- 核心商业引擎相关代码（该部分不在公开仓）
 
-## Pull requests
-1. Link to an issue.
-2. Explain what changed and why.
-3. Include tests/checks for any executable examples.
+## 提交 Issue 前
+1. 先搜索是否已有同类问题
+2. 补充环境信息（系统、版本、插件版本）
+3. 提供最小复现步骤与必要日志（注意脱敏）
+
+## 提交 PR 要求
+1. 关联对应 Issue
+2. 说明变更内容与动机
+3. 如涉及示例或流程，补充验证结果

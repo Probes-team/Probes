@@ -1,4 +1,4 @@
-﻿name: Docs Link Check
+﻿name: 文档链接检查
 on:
   push:
     branches: [main]
@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: echo "Add docs link checker here"
+      - run: echo "在这里接入 docs 链接检查"

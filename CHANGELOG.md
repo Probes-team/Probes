@@ -1,6 +1,9 @@
-﻿# Changelog
+﻿# 更新日志
 
-All notable changes to this repository will be documented in this file.
+本仓库所有重要变更将记录于此。
+
+## [0.1.1] - 2026-05-07
+- 核心文档与模板全面中文化。
 
 ## [0.1.0] - 2026-05-07
-- Initial community repository scaffold.
+- 初始化社区仓库基础结构。

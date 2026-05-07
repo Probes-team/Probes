@@ -1,29 +1,29 @@
-﻿name: Bug report
-description: Report a reproducible issue
+﻿name: 缺陷反馈
+description: 反馈一个可复现的问题
 labels: ["bug"]
 body:
   - type: textarea
     id: environment
     attributes:
-      label: Environment
-      description: OS, VS Code version, extension version
+      label: 环境信息
+      description: 操作系统、VS Code 版本、插件版本
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Reproduction steps
+      label: 复现步骤
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected behavior
+      label: 期望结果
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
-      label: Actual behavior
+      label: 实际结果
     validations:
       required: true

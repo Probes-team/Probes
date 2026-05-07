@@ -1,3 +1,3 @@
 ﻿# FAQ
 
-Add high-frequency questions and answers here.
+在这里沉淀高频问题与标准解答。

@@ -1,3 +1,3 @@
-﻿# Minimal Repro Template
+﻿# 最小复现模板
 
-Provide minimal files needed to reproduce an issue.
+请在该目录放置复现问题所需的最小文件集合。

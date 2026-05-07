@@ -1,6 +1,6 @@
-﻿# Roadmap
+﻿# 路线图
 
-## Near term
-- Launch Discussions categories and templates.
-- Publish FAQ and troubleshooting runbooks.
-- Add docs and examples contribution flow.
+## 近期目标
+- 完成 Discussions 分类与模板
+- 补齐 FAQ 与排障 Runbook
+- 建立文档与示例贡献闭环

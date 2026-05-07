@@ -1,5 +1,5 @@
 ﻿blank_issues_enabled: false
 contact_links:
-  - name: Community Q&A
+  - name: 社区问答
     url: https://github.com/Probes-team/probes-community/discussions
-    about: Ask usage questions in Discussions
+    about: 使用与排障问题请优先在 Discussions 提问

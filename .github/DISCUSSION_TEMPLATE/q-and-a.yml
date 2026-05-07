@@ -1,10 +1,10 @@
-﻿name: Q&A
-about: Ask a question about using Probes
+﻿name: 问答
+about: 提交一个使用问题
 title: "[Q&A] "
 labels: ["q-and-a"]
 body:
   - type: textarea
     attributes:
-      label: Question
+      label: 问题描述
     validations:
       required: true

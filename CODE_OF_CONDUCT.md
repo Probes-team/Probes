@@ -1,7 +1,10 @@
-﻿# Code of Conduct
+﻿# 行为准则
 
-We are committed to a welcoming and harassment-free community.
+我们致力于构建开放、尊重、专业的协作社区。
 
-Be respectful, constructive, and concise.
+请保持：
+- 尊重沟通
+- 聚焦事实
+- 建设性反馈
 
-Report unacceptable behavior to: conduct@probes.team
+如遇不当行为，请联系：conduct@probes.team
