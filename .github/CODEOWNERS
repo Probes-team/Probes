@@ -1,4 +1,11 @@
 ﻿* @Probes-team/owners
+
 /.github/ @Probes-team/maintainers
-/docs/ @Probes-team/maintainers
+/docs/guide/ @Probes-team/docs-reviewers
+/docs/updates/ @Probes-team/maintainers
+/docs/faq/ @Probes-team/community-mods
+/docs/runbooks/ @Probes-team/maintainers
 /examples/ @Probes-team/maintainers
+/README.md @Probes-team/maintainers
+/CONTRIBUTING.md @Probes-team/maintainers
+/SECURITY.md @Probes-team/maintainers

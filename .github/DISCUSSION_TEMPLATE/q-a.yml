@@ -1,0 +1,23 @@
+﻿name: 问答
+about: 使用问题、排障问题、配置问题
+labels:
+  - q-and-a
+body:
+  - type: textarea
+    attributes:
+      label: 问题描述
+      description: 你遇到了什么问题？
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 环境信息
+      description: 操作系统、VS Code 版本、插件版本、芯片/探针（如相关）
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: 你已尝试的操作
+      description: 帮助我们避免重复建议
+    validations:
+      required: false
