@@ -1,0 +1,10 @@
+﻿name: Q&A
+about: Ask a question about using Probes
+title: "[Q&A] "
+labels: ["q-and-a"]
+body:
+  - type: textarea
+    attributes:
+      label: Question
+    validations:
+      required: true

@@ -1,0 +1,4 @@
+﻿* @Probes-team/owners
+/.github/ @Probes-team/maintainers
+/docs/ @Probes-team/maintainers
+/examples/ @Probes-team/maintainers
