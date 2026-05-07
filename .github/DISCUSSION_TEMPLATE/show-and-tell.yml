@@ -1,0 +1,23 @@
+﻿name: 案例展示
+about: 分享你的使用经验、项目案例、最佳实践
+labels:
+  - showcase
+body:
+  - type: textarea
+    attributes:
+      label: 项目背景
+      description: 你在做什么项目，目标是什么
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 使用方式
+      description: 你如何使用 Probes（流程、提示词、工具链）
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 结果与经验
+      description: 有哪些效果、踩坑和建议
+    validations:
+      required: true

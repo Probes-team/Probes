@@ -1,0 +1,51 @@
+﻿name: 📝 文档问题
+description: 反馈文档错误、过期信息、链接失效、步骤不清晰
+title: "[DOCS] "
+labels:
+  - documentation
+body:
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 提交前检查
+      options:
+        - label: 我已搜索现有文档相关 Issue
+          required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: 文档页面路径
+      placeholder: 例如 docs/guide/workflows/flash.md
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem_type
+    attributes:
+      label: 问题类型
+      options:
+        - 信息错误
+        - 信息过期
+        - 链接失效
+        - 步骤不清晰
+        - 排版问题
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 问题描述
+      description: 具体哪里有问题，如何重现或定位
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议改法
+      description: 可选，欢迎直接给出建议文案
+    validations:
+      required: false

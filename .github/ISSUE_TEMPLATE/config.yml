@@ -1,5 +1,8 @@
 ﻿blank_issues_enabled: false
 contact_links:
-  - name: 社区问答
-    url: https://github.com/Probes-team/probes-community/discussions
-    about: 使用与排障问题请优先在 Discussions 提问
+  - name: 社区问答（Discussions）
+    url: https://github.com/Probes-team/Probes/discussions
+    about: 使用咨询、经验交流、开放讨论请优先发 Discussions
+  - name: 安全问题上报
+    url: https://github.com/Probes-team/Probes/security/policy
+    about: 漏洞与安全风险请按 SECURITY.md 私密上报

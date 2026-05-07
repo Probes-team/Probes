@@ -1,10 +1,27 @@
 ﻿name: 文档链接检查
+
 on:
   push:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
   link-check:
+    name: Link Check (Docs)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: echo "在这里接入 docs 链接检查"
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Link check for docs
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --exclude-mail
+            --accept 200,206,301,302,429
+            "docs/**/*.md"
