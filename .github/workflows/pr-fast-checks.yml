@@ -33,6 +33,7 @@ jobs:
           args: >-
             --verbose
             --no-progress
-            --exclude-mail
+            
             --accept 200,206,301,302,429
             "**/*.md"
+
