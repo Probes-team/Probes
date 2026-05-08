@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢反馈。请尽量描述清楚现象并附上关键日志（注意脱敏）。
+        非常感谢你的反馈与帮助！请尽量详细描述问题现象，并附上关键日志或截图（记得先脱敏），这会帮助我们更快定位并修复问题。
 
   - type: textarea
     id: actual
@@ -55,3 +55,4 @@ body:
         - Other
     validations:
       required: false
+
