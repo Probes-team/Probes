@@ -4,13 +4,10 @@ title: "[DOCS] "
 labels:
   - documentation
 body:
-  - type: checkboxes
-    id: preflight
+  - type: markdown
     attributes:
-      label: 提交前检查
-      options:
-        - label: 我已搜索现有文档相关 Issue
-          required: true
+      value: |
+        非常感谢你的反馈与帮助！请直接描述文档问题并给出你的改进建议，我们会尽快处理。
 
   - type: input
     id: page
@@ -20,32 +17,10 @@ body:
     validations:
       required: true
 
-  - type: dropdown
-    id: problem_type
+  - type: textarea
+    id: details_and_suggestion
     attributes:
-      label: 问题类型
-      options:
-        - 信息错误
-        - 信息过期
-        - 链接失效
-        - 步骤不清晰
-        - 排版问题
-        - 其他
+      label: 问题描述与建议改法
+      description: 请说明具体哪里有问题，以及你建议如何修改。
     validations:
       required: true
-
-  - type: textarea
-    id: details
-    attributes:
-      label: 问题描述
-      description: 具体哪里有问题，如何重现或定位
-    validations:
-      required: true
-
-  - type: textarea
-    id: suggestion
-    attributes:
-      label: 建议改法
-      description: 可选，欢迎直接给出建议文案
-    validations:
-      required: false
