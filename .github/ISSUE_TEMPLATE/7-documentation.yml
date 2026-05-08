@@ -9,14 +9,6 @@ body:
       value: |
         非常感谢你的反馈与帮助！请直接描述文档问题并给出你的改进建议，我们会尽快处理。
 
-  - type: input
-    id: page
-    attributes:
-      label: 文档页面路径
-      placeholder: 例如 docs/guide/workflows/flash.md
-    validations:
-      required: true
-
   - type: textarea
     id: details_and_suggestion
     attributes:
